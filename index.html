@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ETS LDD — Équipements agricoles et énergie solaire au Sénégal</title>
+<meta name="claude:search" content="Site vitrine professionnel d'une entreprise sénégalaise d'équipements agricoles : motopompes, panneaux solaires, batteries, groupes électrogènes, tuyauterie et quincaillerie. On y parcourt les solutions par besoin, un carrousel de gammes, une carte interactive des quatre agences et une demande de devis en trois étapes envoyée sur WhatsApp. Ambiance cinématique sombre, vert nuit et or, grandes photos de champs irrigués, animations au défilement.">
+<meta name="description" content="ETS LDD équipe les exploitations agricoles du Sénégal depuis 1998 : motopompes, panneaux solaires, batteries, groupes électrogènes, tuyauterie et quincaillerie. 4 agences à Mboro, Thiès et Saint-Louis.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ETS LDD — L'eau et l'énergie qui font pousser le Sénégal">
+<meta property="og:description" content="Motopompes, panneaux solaires, batteries, groupes électrogènes, tuyauterie et quincaillerie. 4 agences à Mboro, Thiès et Saint-Louis.">
+<meta property="og:image" content="img/hero.jpg">
+<meta name="theme-color" content="#06120b">
+<link rel="preload" as="image" href="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06120b;--bg2:#0a1d13;--card:#0e2418;--line:rgba(244,239,227,.12);--ink:#f4efe3;--soft:#b5c0b7;--gold:#e3ad3c;--gold2:#f1c560;--dark:#1a1204;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;color-scheme:dark}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:112%;font-weight:800;line-height:1.04;letter-spacing:-.01em;margin:0}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.lab{display:inline-flex;align-items:center;gap:10px;margin:0;color:var(--gold);font-weight:600;font-size:15px}
+.lab::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.h2{font-size:clamp(34px,4.6vw,58px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .25s,background .25s,color .25s,border-color .25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gold{background:var(--gold);color:var(--dark)}.gold:hover{background:var(--gold2)}
+.ghost{background:rgba(244,239,227,.07);color:var(--ink);border-color:rgba(244,239,227,.24);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}.ghost:hover{background:rgba(244,239,227,.15)}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.js [data-r]{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}.js [data-r].in{opacity:1;transform:none}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js [data-r]{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js');addEventListener('error',function(){document.documentElement.classList.remove('js')});</script>
+</head>
+<body data-whatsapp="" data-shop-url="">
+<!--
+  RÉGLAGES À COMPLÉTER AVANT LA MISE EN LIGNE
+  1. data-whatsapp sur <body> : numéro WhatsApp principal, format international sans "+" ni espaces (ex. 221XXXXXXXXX).
+  2. data-shop-url sur <body> : adresse de la boutique en ligne (ex. https://boutique.votre-domaine.sn).
+  3. Section "Nos agences" : adresse, téléphone, horaires et data-wa (WhatsApp) de chaque agence.
+  Les photos du dossier img/ sont des illustrations : remplacez-les par vos vraies photos quand vous les aurez.
+-->
+
+<style>
+.skip{position:absolute;left:-9999px;top:10px;z-index:100;background:var(--gold);color:var(--dark);padding:10px 16px;border-radius:10px;font-weight:600}.skip:focus{left:12px}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--gold);z-index:60}
+#hd{position:fixed;top:0;left:0;right:0;z-index:50;border-bottom:1px solid transparent;transition:background .35s,border-color .35s}
+#hd.solid{background:rgba(6,18,11,.82);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);border-color:var(--line)}
+.hd-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:84px;transition:height .35s}
+#hd.solid .hd-in{height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mono{width:46px;height:46px;color:var(--gold);flex:none}
+.bt b{display:block;font:800 19px/1 Archivo,sans-serif;font-stretch:118%}
+.bt small{display:block;color:var(--soft);font-size:13px;margin-top:5px}
+.nav{display:flex;gap:30px}
+.nav a{position:relative;padding:6px 0;text-decoration:none;font-weight:500;font-size:15px;color:#dfe4dc}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav a:hover::after,.nav a.on::after{transform:scaleX(1)}
+.hd-cta{display:flex;align-items:center;gap:10px}
+.sm{min-height:44px;padding:0 20px;font-size:15px}
+.burger{display:none;place-items:center;width:46px;height:46px;border-radius:50%;border:1px solid rgba(244,239,227,.25);background:rgba(244,239,227,.06);color:var(--ink);cursor:pointer}
+.burger svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+@media(max-width:1100px){.nav{display:none}.burger{display:grid}}
+@media(max-width:680px){.hd-cta .ghost{display:none}}
+@media(max-width:480px){.hd-cta .gold{display:none}.bt small{display:none}}
+.menu{position:fixed;inset:0;z-index:70;display:flex;flex-direction:column;padding:20px 24px 32px;overflow:auto;background:rgba(6,18,11,.97);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.menu[hidden]{display:none}
+.menu-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:36px}
+.menu nav{display:flex;flex-direction:column}
+.menu nav a{font:800 clamp(32px,9vw,54px)/1.15 Archivo,sans-serif;font-stretch:112%;text-decoration:none;padding:6px 0}
+.menu nav a:hover{color:var(--gold)}
+.menu-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+</style>
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="bar" aria-hidden="true"></div>
+<header id="hd">
+  <div class="wrap hd-in">
+    <a href="#top" class="brand" aria-label="ETS LDD, retour en haut">
+      <svg class="mono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="24" y="28.6" text-anchor="middle" fill="currentColor" font-family="Archivo, sans-serif" font-weight="800" font-size="13.5" font-stretch="115%">LDD</text></svg>
+      <span class="bt"><b>ETS LDD</b><small>Depuis 1998</small></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#solutions">Solutions</a>
+      <a href="#produits">Produits</a>
+      <a href="#histoire">Notre histoire</a>
+      <a href="#agences">Agences</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <div class="hd-cta">
+      <a class="btn ghost sm" href="#" data-shop>Boutique en ligne</a>
+      <a class="btn gold sm" href="#devis">Demander un devis</a>
+      <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="menu" id="menu" hidden>
+  <div class="menu-top">
+    <span class="brand"><svg class="mono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="24" y="28.6" text-anchor="middle" fill="currentColor" font-family="Archivo, sans-serif" font-weight="800" font-size="13.5">LDD</text></svg><span class="bt"><b>ETS LDD</b></span></span>
+    <button class="burger" id="mclose" type="button" aria-label="Fermer le menu" style="display:grid"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <nav aria-label="Menu">
+    <a href="#solutions">Solutions</a>
+    <a href="#produits">Produits</a>
+    <a href="#histoire">Notre histoire</a>
+    <a href="#agences">Agences</a>
+    <a href="#faq">Questions fréquentes</a>
+  </nav>
+  <div class="menu-cta">
+    <a class="btn gold" href="#devis">Demander un devis</a>
+    <a class="btn ghost" href="#" data-shop>Boutique en ligne</a>
+  </div>
+</div>
+
+<main id="main">
+<style>
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:150px 0 40px;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:-8% 0 0;z-index:-2;will-change:transform}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;animation:kb 24s cubic-bezier(.2,.6,.2,1) both}
+@keyframes kb{from{transform:scale(1.16)}to{transform:scale(1.02)}}
+.hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,18,11,.9) 0%,rgba(6,18,11,.62) 34%,rgba(6,18,11,.14) 68%,rgba(6,18,11,0) 100%),linear-gradient(0deg,var(--bg) 0%,rgba(6,18,11,0) 42%),linear-gradient(180deg,rgba(6,18,11,.75) 0%,rgba(6,18,11,0) 24%)}
+.hero-h{font-size:clamp(42px,7vw,100px);font-stretch:116%;line-height:.96;margin:24px 0 28px;max-width:11.5em}
+.ln{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
+.ln>span{display:block;animation:up 1.15s cubic-bezier(.2,.75,.1,1) both}
+.ln:nth-child(2)>span{animation-delay:.12s}.ln:nth-child(3)>span{animation-delay:.24s}
+@keyframes up{from{transform:translateY(108%)}to{transform:none}}
+.hero .lab{animation:fade 1s .1s both}
+.hero-p{max-width:580px;font-size:18px;color:#dde3da;margin:0 0 34px;animation:fade 1.2s .5s both}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;animation:fade 1.2s .65s both}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:64px 0 0;border:1px solid var(--line);border-radius:22px;background:rgba(6,18,11,.5);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);animation:fade 1.2s .85s both}
+.stats div{padding:22px 26px}.stats div+div{border-left:1px solid var(--line)}
+.stats b{display:block;font:800 clamp(28px,3.2vw,42px)/1 Archivo,sans-serif;font-stretch:115%;color:var(--gold)}
+.stats span{display:block;color:var(--soft);font-size:14px;margin-top:8px}
+@media(max-width:520px){.hero-h{font-size:clamp(34px,10vw,44px);font-stretch:100%}}
+@media(max-width:760px){.hero{padding-top:120px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:44px}.stats div{padding:18px 20px}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}.hero-p{font-size:17px}}
+</style>
+<section class="hero" id="top">
+  <div class="hero-bg" data-speed="-0.3"><img src="img/hero.jpg" alt="Vue aérienne de parcelles maraîchères irriguées au lever du soleil, près de la côte" width="1920" height="1080" fetchpriority="high"></div>
+  <div class="hero-shade"></div>
+  <div class="wrap">
+    <p class="lab">Équipements agricoles et énergie solaire, depuis 1998</p>
+    <h1 class="hero-h"><span class="ln"><span>L'eau et l'énergie</span></span><span class="ln"><span>qui font pousser</span></span><span class="ln"><span>le Sénégal.</span></span></h1>
+    <p class="hero-p">Motopompes, panneaux solaires, batteries, groupes électrogènes, tuyauterie et quincaillerie : ETS LDD équipe les exploitations des Niayes jusqu'au fleuve Sénégal, avec 4 agences et plus de 25 ans de métier.</p>
+    <div class="hero-cta">
+      <a class="btn gold" href="#devis">Demander un devis <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn ghost" href="#solutions">Découvrir nos solutions</a>
+    </div>
+    <div class="stats">
+      <div><b>1998</b><span>Année de création</span></div>
+      <div><b>4</b><span>Agences</span></div>
+      <div><b>3</b><span>Villes : Mboro, Thiès, Saint-Louis</span></div>
+      <div><b>6</b><span>Gammes de produits</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.mq-w{position:relative;z-index:3;margin-top:-26px;overflow:hidden;padding:18px 0}
+.mq{background:var(--gold);color:var(--dark);transform:rotate(-1.6deg);width:106%;margin-left:-3%;padding:18px 0;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.mq-t{display:flex;align-items:center;width:max-content;animation:mq 38s linear infinite}
+.mq:hover .mq-t{animation-play-state:paused}
+.mq span{font:800 clamp(22px,2.6vw,34px)/1 Archivo,sans-serif;font-stretch:120%;white-space:nowrap;padding:0 30px}
+.mq i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--dark)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq-w" aria-hidden="true">
+  <div class="mq"><div class="mq-t">
+    <span>Motopompes</span><i></i><span>Panneaux solaires</span><i></i><span>Batteries</span><i></i><span>Groupes électrogènes</span><i></i><span>Tuyauterie</span><i></i><span>Irrigation</span><i></i><span>Quincaillerie</span><i></i>
+    <span>Motopompes</span><i></i><span>Panneaux solaires</span><i></i><span>Batteries</span><i></i><span>Groupes électrogènes</span><i></i><span>Tuyauterie</span><i></i><span>Irrigation</span><i></i><span>Quincaillerie</span><i></i>
+  </div></div>
+</div>
+
+<style>
+.story{padding:130px 0 120px}
+.story-g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:76px;align-items:center}
+.story-h{font-size:clamp(30px,3.3vw,46px);font-weight:700;font-stretch:104%;line-height:1.12;margin:22px 0 28px}
+.story-p p{color:var(--soft);font-size:17px;margin:0 0 16px;max-width:60ch}
+.story-p strong{color:var(--ink);font-weight:600}
+.founder{display:flex;align-items:center;gap:16px;margin-top:30px;padding:18px 22px;border:1px solid var(--line);border-radius:20px;background:var(--card);max-width:470px}
+.f-mono{flex:none;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--gold);color:var(--dark);font:800 16px Archivo,sans-serif;font-stretch:115%}
+.founder b{display:block;font:700 19px/1.2 Archivo,sans-serif;font-stretch:105%}
+.founder small{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+.story-img{position:relative;padding:0 0 110px 70px}
+.si1,.si2{margin:0;overflow:hidden;aspect-ratio:3/4}
+.si1{border-radius:28px}
+.si2{position:absolute;left:0;bottom:0;width:46%;border-radius:22px;border:6px solid var(--bg);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.si1 img,.si2 img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;right:-14px;top:40px;max-width:200px;padding:18px 22px;border-radius:20px;background:var(--gold);color:var(--dark);box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.badge b{display:block;font:800 40px/1 Archivo,sans-serif;font-stretch:115%}
+.badge span{display:block;margin-top:6px;font-size:14px;font-weight:600;line-height:1.35}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;margin-top:110px;border-top:1px solid var(--line)}
+.nums>div{padding-top:30px}
+.nums b{display:block;font:800 clamp(52px,6.4vw,92px)/1 Archivo,sans-serif;font-stretch:116%;color:var(--gold)}
+.nums span{display:block;margin-top:12px;color:var(--soft);font-size:15px}
+@media(max-width:960px){.story{padding-top:100px}.story-g{grid-template-columns:minmax(0,1fr);gap:56px}.story-img{max-width:560px;padding-left:50px}}
+@media(max-width:700px){.nums{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:80px}.badge{right:0;top:auto;bottom:24px;padding:14px 16px;max-width:170px}.badge b{font-size:32px}.story-img{padding:0 0 80px 34px}}
+</style>
+<section class="story" id="histoire">
+  <div class="wrap story-g">
+    <div>
+      <p class="lab" data-r>Notre histoire</p>
+      <h2 class="story-h" data-r>Depuis 1998, une conviction : chaque exploitation mérite un équipement fiable, à deux pas de chez elle.</h2>
+      <div class="story-p" data-r>
+        <p>Tout commence avec <strong>Lamane Diop Djitte</strong>. En 1998, il fonde ETS LDD, qui porte ses initiales, pour que les agriculteurs trouvent près de chez eux le matériel qui fait la différence entre une saison difficile et une belle récolte.</p>
+        <p>Aujourd'hui, l'entreprise familiale compte quatre agences, à Mboro, Thiès et Saint-Louis, et accompagne maraîchers, exploitants et particuliers dans leurs projets d'irrigation et d'énergie.</p>
+      </div>
+      <div class="founder" data-r>
+        <span class="f-mono">LDD</span>
+        <div><b>Lamane Diop Djitte</b><small>Fondateur d'ETS LDD · LDD, ce sont ses initiales</small></div>
+      </div>
+    </div>
+    <div class="story-img">
+      <figure class="si1" data-speed="-0.05"><img src="img/maraichere.jpg" alt="Maraîchère tenant un panier de légumes frais au milieu de ses cultures" width="960" height="1280" loading="lazy" decoding="async"></figure>
+      <figure class="si2" data-speed="0.09"><img src="img/agriculteur.jpg" alt="Agriculteur souriant tenant une botte d'oignons fraîchement récoltés" width="960" height="1280" loading="lazy" decoding="async"></figure>
+      <div class="badge"><b>1998</b><span>L'année où tout a commencé</span></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="nums" data-r>
+      <div><b data-count="28" id="yrs">28</b><span>ans d'expérience</span></div>
+      <div><b data-count="4">4</b><span>agences au Sénégal</span></div>
+      <div><b data-count="3">3</b><span>villes : Mboro, Thiès, Saint-Louis</span></div>
+      <div><b data-count="6">6</b><span>gammes de produits</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sol{padding:112px 0;background:var(--bg2)}
+.head{max-width:800px;margin-bottom:54px}
+.head .h2{margin-top:18px}
+.sol-g{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.4fr);gap:36px;align-items:stretch}
+.tabs{display:flex;flex-direction:column;gap:10px}
+.tab{display:flex;align-items:center;gap:18px;width:100%;padding:22px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:background .3s,border-color .3s}
+.tab:hover{background:rgba(244,239,227,.04)}
+.tab.on{background:var(--card);border-color:rgba(227,173,60,.6)}
+.ti{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:rgba(227,173,60,.12);color:var(--gold);transition:background .3s,color .3s}
+.tab.on .ti{background:var(--gold);color:var(--dark)}
+.ico{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab b{display:block;font:700 20px/1.2 Archivo,sans-serif;font-stretch:105%}
+.tab small{display:block;margin-top:4px;color:var(--soft);font-size:14px}
+.stage{position:relative;min-height:580px;border-radius:28px;overflow:hidden;background:var(--card)}
+.imgs{position:absolute;inset:0}
+.imgs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.07);transition:opacity .9s,transform 1.8s cubic-bezier(.2,.7,.2,1)}
+.imgs img.on{opacity:1;transform:none}
+.imgs::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,18,11,.95) 0%,rgba(6,18,11,.5) 42%,rgba(6,18,11,0) 72%)}
+.panes{position:absolute;left:0;right:0;bottom:0;padding:38px}
+.pane:not([hidden]){animation:fade .6s both}
+.pane h3{font-size:clamp(26px,2.6vw,36px);margin-bottom:12px}
+.pane p{max-width:56ch;margin:0 0 18px;color:#dfe4dc;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 24px}
+.chips li{padding:7px 14px;border-radius:999px;border:1px solid rgba(244,239,227,.26);background:rgba(6,18,11,.5);font-size:14px;font-weight:500}
+@media(max-width:960px){.sol-g{grid-template-columns:minmax(0,1fr)}.tabs{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tab{flex:none;width:auto;padding:12px 18px 12px 12px;scroll-snap-align:start}.tab small{display:none}.ti{width:40px;height:40px;border-radius:12px}.tab b{font-size:16px;white-space:nowrap}}
+@media(max-width:700px){.stage{min-height:0}.imgs{position:relative;aspect-ratio:4/3}.imgs::after{display:none}.panes{position:relative;padding:24px}.pane p{font-size:16px}}
+</style>
+<section class="sol" id="solutions">
+  <div class="wrap">
+    <div class="head" data-r>
+      <p class="lab">Solutions</p>
+      <h2 class="h2">Une réponse à chaque besoin de votre exploitation.</h2>
+    </div>
+    <div class="sol-g">
+      <div class="tabs" role="tablist" aria-label="Solutions par besoin">
+        <button class="tab on" role="tab" id="t0" aria-controls="p0" aria-selected="true" type="button"><span class="ti"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span><span><b>Irriguer vos parcelles</b><small>Pompage, tuyaux et raccords</small></span></button>
+        <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1" type="button"><span class="ti"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span><b>Passer au solaire</b><small>Panneaux et batteries</small></span></button>
+        <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" type="button"><span class="ti"><svg class="ico" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span><span><b>Sécuriser votre énergie</b><small>Groupes électrogènes et batteries</small></span></button>
+        <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1" type="button"><span class="ti"><svg class="ico" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span><span><b>Équiper votre exploitation</b><small>Quincaillerie et fournitures</small></span></button>
+      </div>
+      <div class="stage">
+        <div class="imgs">
+          <img class="on" src="img/arrosage.jpg" alt="Eau pompée jaillissant d'un tuyau au bord d'une parcelle" width="1280" height="960" loading="lazy" decoding="async">
+          <img src="img/solaire.jpg" alt="Rangée de panneaux solaires devant un baobab au coucher du soleil" width="1280" height="960" loading="lazy" decoding="async">
+          <img src="img/groupe.jpg" alt="Groupe électrogène éclairant un bâtiment agricole à la tombée de la nuit" width="1280" height="960" loading="lazy" decoding="async">
+          <img src="img/quincaillerie.jpg" alt="Rayons de tuyaux, raccords et pompes dans un magasin de quincaillerie" width="1280" height="960" loading="lazy" decoding="async">
+        </div>
+        <div class="panes">
+          <div class="pane" role="tabpanel" id="p0" aria-labelledby="t0">
+            <h3>Amener l'eau là où elle fait pousser.</h3>
+            <p>Du puits, du forage ou du bassin jusqu'aux planches : motopompes, tuyaux et raccords pour irriguer vos cultures de façon régulière, saison après saison.</p>
+            <ul class="chips"><li>Motopompes</li><li>Tuyauterie</li><li>Raccords et vannes</li></ul>
+            <a class="btn gold" href="#devis" data-need="Motopompe,Tuyauterie et irrigation">Demander un devis irrigation</a>
+          </div>
+          <div class="pane" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+            <h3>L'énergie du soleil au service de vos cultures.</h3>
+            <p>Panneaux solaires et batteries pour produire votre propre électricité, alimenter vos équipements et réduire vos dépenses de carburant.</p>
+            <ul class="chips"><li>Panneaux solaires</li><li>Batteries</li></ul>
+            <a class="btn gold" href="#devis" data-need="Panneaux solaires,Batteries">Demander un devis solaire</a>
+          </div>
+          <div class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+            <h3>Ne plus jamais vous arrêter faute de courant.</h3>
+            <p>Groupes électrogènes et batteries pour garder pompes, chambres froides, ateliers et maisons alimentés, même pendant les coupures.</p>
+            <ul class="chips"><li>Groupes électrogènes</li><li>Batteries</li></ul>
+            <a class="btn gold" href="#devis" data-need="Groupe électrogène,Batteries">Demander un devis énergie</a>
+          </div>
+          <div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+            <h3>Tout ce qu'il faut, au même comptoir.</h3>
+            <p>Quincaillerie, outillage et fournitures pour construire, réparer et entretenir votre exploitation, sans courir d'un magasin à l'autre.</p>
+            <ul class="chips"><li>Quincaillerie</li><li>Outillage</li><li>Tuyauterie</li></ul>
+            <a class="btn gold" href="#devis" data-need="Quincaillerie">Demander un devis</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.prod{padding:112px 0 100px}
+.prod-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:46px}
+.prod-head .h2{margin-top:18px;max-width:720px}
+.pnav{display:flex;gap:10px}
+.pnav button{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;border:1px solid rgba(244,239,227,.26);background:transparent;color:var(--ink);cursor:pointer;transition:background .25s,color .25s,border-color .25s,opacity .25s}
+.pnav button:hover:not(:disabled){background:var(--gold);color:var(--dark);border-color:var(--gold)}
+.pnav button:disabled{opacity:.35;cursor:default}
+.pnav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(24px,calc((100vw - 1240px)/2 + 24px));padding:6px max(24px,calc((100vw - 1240px)/2 + 24px)) 20px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.pc{flex:0 0 clamp(290px,31vw,410px);scroll-snap-align:start;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .45s}
+.pc:hover{transform:translateY(-6px);border-color:rgba(227,173,60,.5)}
+.pc-img{aspect-ratio:4/3;overflow:hidden}
+.pc-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s cubic-bezier(.2,.7,.2,1)}
+.pc:hover .pc-img img{transform:scale(1.07)}
+.pc-b{display:flex;flex-direction:column;gap:10px;flex:1;padding:26px 26px 28px}
+.tag{align-self:flex-start;padding:5px 12px;border-radius:999px;background:rgba(227,173,60,.13);color:var(--gold);font-size:13px;font-weight:600}
+.pc h3{font-size:26px;font-stretch:108%}
+.pc p{flex:1;margin:0;color:var(--soft)}
+.pc-a{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-weight:600;text-decoration:none}
+.pc-a svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .3s}
+.pc-a:hover{color:var(--gold)}.pc-a:hover svg{transform:translateX(4px)}
+@media(max-width:640px){.pc{flex-basis:84vw}.pnav button{width:48px;height:48px}}
+</style>
+<section class="prod" id="produits">
+  <div class="wrap prod-head">
+    <div data-r><p class="lab">Nos gammes</p><h2 class="h2">Le matériel qui fait tourner l'exploitation.</h2></div>
+    <div class="pnav">
+      <button id="pv" type="button" aria-label="Gammes précédentes"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+      <button id="nx" type="button" aria-label="Gammes suivantes"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Gammes de produits, faites défiler">
+    <article class="pc"><div class="pc-img"><img src="img/motopompe.jpg" alt="Motopompe en marche au bord d'un puits, l'eau jaillit du tuyau" width="1280" height="960" loading="lazy" decoding="async"></div><div class="pc-b"><span class="tag">Irrigation</span><h3>Motopompes</h3><p>Thermiques ou électriques, pour pomper l'eau du puits, du forage ou du bassin et irriguer vos parcelles.</p><a class="pc-a" href="#" data-shop>Voir dans la boutique <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    <article class="pc"><div class="pc-img"><img src="img/solaire.jpg" alt="Panneaux solaires installés devant un baobab" width="1280" height="960" loading="lazy" decoding="async"></div><div class="pc-b"><span class="tag">Énergie solaire</span><h3>Panneaux solaires</h3><p>Pour produire votre propre électricité et faire tourner vos équipements avec l'énergie du soleil.</p><a class="pc-a" href="#" data-shop>Voir dans la boutique <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    <article class="pc"><div class="pc-img"><img src="img/batteries.jpg" alt="Batteries reliées à un régulateur solaire dans un local technique" width="1280" height="960" loading="lazy" decoding="async"></div><div class="pc-b"><span class="tag">Énergie</span><h3>Batteries</h3><p>Pour stocker l'énergie solaire et garder vos équipements en marche, de jour comme de nuit.</p><a class="pc-a" href="#" data-shop>Voir dans la boutique <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    <article class="pc"><div class="pc-img"><img src="img/groupe.jpg" alt="Groupe électrogène sur dalle à côté d'un bâtiment" width="1280" height="960" loading="lazy" decoding="async"></div><div class="pc-b"><span class="tag">Énergie</span><h3>Groupes électrogènes</h3><p>Une source d'électricité fiable pour l'exploitation, l'atelier ou la maison, même en cas de coupure.</p><a class="pc-a" href="#" data-shop>Voir dans la boutique <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    <article class="pc"><div class="pc-img"><img src="img/irrigation.jpg" alt="Tuyau d'irrigation et raccords entre de jeunes plants" width="1280" height="960" loading="lazy" decoding="async"></div><div class="pc-b"><span class="tag">Irrigation</span><h3>Tuyauterie et irrigation</h3><p>Tuyaux, raccords et vannes pour amener l'eau jusqu'à chaque planche de votre exploitation.</p><a class="pc-a" href="#" data-shop>Voir dans la boutique <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    <article class="pc"><div class="pc-img"><img src="img/quincaillerie.jpg" alt="Rayons de quincaillerie : tuyaux, raccords, câbles et pompes" width="1280" height="960" loading="lazy" decoding="async"></div><div class="pc-b"><span class="tag">Équipement</span><h3>Quincaillerie</h3><p>Outillage et fournitures pour construire, réparer et entretenir votre exploitation.</p><a class="pc-a" href="#" data-shop>Voir dans la boutique <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+  </div>
+</section>
+
+<style>
+.why{padding:112px 0;background:var(--bg2)}
+.why-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:80px;align-items:start}
+.why-l .h2{margin:18px 0 22px}
+.why-l p{max-width:44ch;margin:0 0 30px;color:var(--soft);font-size:17px}
+@media(min-width:961px){.why-l{position:sticky;top:120px}}
+.why-list{list-style:none;margin:0;padding:0}
+.why-list li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:24px;padding:34px 0;border-top:1px solid var(--line)}
+.why-list li:last-child{border-bottom:1px solid var(--line)}
+.wi{display:grid;place-items:center;width:64px;height:64px;border-radius:18px;background:rgba(227,173,60,.12);color:var(--gold)}
+.wi .ico{width:30px;height:30px}
+.why-list h3{font-size:clamp(22px,2.2vw,28px);font-stretch:106%;margin:4px 0 10px}
+.why-list p{margin:0;color:var(--soft);font-size:17px;max-width:52ch}
+@media(max-width:960px){.why-g{grid-template-columns:minmax(0,1fr);gap:44px}}
+@media(max-width:520px){.why-list li{grid-template-columns:minmax(0,1fr);gap:16px}}
+</style>
+<section class="why">
+  <div class="wrap why-g">
+    <div class="why-l" data-r>
+      <p class="lab">Pourquoi LDD</p>
+      <h2 class="h2">Ce qui fait la différence, saison après saison.</h2>
+      <p>Choisir son fournisseur, c'est choisir qui sera là quand la pompe doit tourner. Voici ce que nos clients trouvent chez nous.</p>
+      <a class="btn ghost" href="#agences">Trouver une agence</a>
+    </div>
+    <ol class="why-list">
+      <li data-r><span class="wi"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><h3>Plus de 25 ans de terrain</h3><p>Depuis 1998, nous équipons les exploitations du Sénégal : une expérience construite sur le terrain, saison après saison.</p></div></li>
+      <li data-r><span class="wi"><svg class="ico" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9h18M9 20v-6h6v6"/></svg></span><div><h3>Tout au même endroit</h3><p>Pompage, énergie, tuyauterie et quincaillerie : un seul interlocuteur pour tout votre projet, de l'eau à l'électricité.</p></div></li>
+      <li data-r><span class="wi"><svg class="ico" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><div><h3>Des conseils honnêtes</h3><p>On vous aide à choisir le matériel adapté à votre surface, votre source d'eau et votre budget, ni plus, ni moins.</p></div></li>
+      <li data-r><span class="wi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3>Un suivi après l'achat</h3><p>Un souci avec un produit ? Faites une demande de retour ou d'échange depuis votre compte client ou directement en agence.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.ag{padding:112px 0}
+.ag-g{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;align-items:start}
+.map{position:relative;padding:26px;border-radius:28px;border:1px solid var(--line);background:radial-gradient(120% 90% at 18% 30%,#14372a 0%,#0b2016 55%,#07150e 100%);overflow:hidden}
+.map svg{display:block;width:100%;height:auto}
+.land{fill:#123322}
+.sn{fill:url(#dots);stroke:rgba(227,173,60,.6);stroke-width:1.4;stroke-linejoin:round}
+.lbl{fill:#869a8c;font:500 12px Inter,sans-serif}
+.sea{fill:#6e8676;font:italic 500 12px Inter,sans-serif}
+.ref circle{fill:#cdd6ce}.ref text{fill:#cdd6ce;font:600 12px Inter,sans-serif}
+.pin{cursor:pointer;outline:none}
+.halo{fill:var(--gold);transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+.dot{fill:var(--gold);stroke:var(--bg);stroke-width:3;transition:fill .3s}
+.pin text{fill:var(--ink);font:700 15px Archivo,sans-serif;font-stretch:106%;transition:fill .3s}
+.pin .sub{fill:var(--soft);font:500 11.5px Inter,sans-serif}
+.pin.on .dot{fill:#fff}.pin.on text:not(.sub){fill:var(--gold)}
+.pin:focus-visible .dot{stroke:var(--gold2);stroke-width:4}
+@keyframes pulse{0%{transform:scale(.7);opacity:.6}100%{transform:scale(2.6);opacity:0}}
+.mapinfo{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;margin-top:14px;padding:14px 18px;border-radius:16px;border:1px solid var(--line);background:rgba(6,18,11,.6)}
+.mapinfo small{color:var(--gold);font-weight:600;font-size:13px}
+.mapinfo b{font:700 19px/1.2 Archivo,sans-serif;font-stretch:105%}
+.mapinfo span{color:var(--soft);font-size:14px}
+.ag-list{display:grid;gap:12px}
+.agc{border:1px solid var(--line);border-radius:22px;background:var(--card);transition:border-color .3s}
+.agc.on{border-color:rgba(227,173,60,.6)}
+.agc-h{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;padding:22px 24px;border:0;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.agc-h small{display:block;color:var(--gold);font-weight:600;font-size:13px}
+.agc-h b{display:block;font:700 22px/1.2 Archivo,sans-serif;font-stretch:106%}
+.agc-h svg{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;transition:transform .35s}
+.agc.on .agc-h svg{transform:rotate(45deg)}
+.agc-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
+.agc.on .agc-b{grid-template-rows:1fr}
+.agc-b>div{overflow:hidden;min-height:0}
+.agc-in{padding:0 24px 24px}
+.agc-in p{display:flex;gap:12px;align-items:flex-start;margin:0 0 10px;color:#dfe4dc}
+.agc-in p svg{flex:none;width:20px;height:20px;margin-top:2px;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.todo{color:var(--soft);font-style:italic}
+.agc-a{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+@media(max-width:1020px){.ag-g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.map{padding:14px}.pin text{font-size:17px}.pin .sub{font-size:13px}}
+</style>
+<section class="ag" id="agences">
+  <div class="wrap">
+    <div class="head" data-r>
+      <p class="lab">Nos agences</p>
+      <h2 class="h2">Quatre agences, de Mboro à Saint-Louis.</h2>
+    </div>
+    <div class="ag-g">
+      <div class="map" data-r>
+        <svg id="mapsvg" viewBox="0 0 650 490" role="img" aria-labelledby="mapt">
+          <title id="mapt">Carte du Sénégal avec les agences ETS LDD de Saint-Louis, Mboro (deux agences) et Thiès</title>
+          <defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.25" fill="rgba(227,173,60,.36)"/></pattern></defs>
+          <path class="land" d="M129.1 87.0 L145.5 65.0 L184.3 45.0 L208.5 43.0 L256.9 35.0 L281.1 29.0 L319.8 35.0 L353.7 55.0 L392.4 85.0 L431.1 105.0 L445.7 130.0 L474.7 150.0 L494.1 185.0 L522.2 205.0 L543.4 222.0 L545.4 250.0 L561.8 285.0 L586.0 320.0 L605.4 355.0 L619.9 385.0 L628.6 400.0 L624.8 435.0 L626.7 455.0 L557.0 453.0 L508.6 455.0 L460.2 445.0 L401.1 427.0 L334.3 427.0 L256.9 427.0 L208.5 452.0 L150.4 460.0 L109.7 462.0 L102.9 440.0 L103.9 410.0 L106.8 389.0 L160.1 371.0 L218.2 365.0 L276.2 360.0 L324.6 380.0 L387.6 365.0 L392.4 353.0 L353.7 340.0 L295.6 330.0 L237.5 333.0 L198.8 337.0 L160.1 335.0 L125.2 336.0 L116.5 320.0 L103.9 300.0 L97.1 278.0 L85.5 253.0 L72.9 240.0 L57.4 225.0 L41.0 229.0 L31.3 221.0 L39.0 216.0 L53.6 213.0 L71.0 202.0 L86.5 187.0 L94.2 177.0 L111.7 153.0 L123.3 125.0 L129.1 100.0 L131.0 92.0Z"/>
+          <path class="sn" d="M129.1 87.0 L145.5 65.0 L184.3 45.0 L208.5 43.0 L256.9 35.0 L281.1 29.0 L319.8 35.0 L353.7 55.0 L392.4 85.0 L431.1 105.0 L445.7 130.0 L474.7 150.0 L494.1 185.0 L522.2 205.0 L543.4 222.0 L545.4 250.0 L561.8 285.0 L586.0 320.0 L605.4 355.0 L619.9 385.0 L628.6 400.0 L624.8 435.0 L626.7 455.0 L557.0 453.0 L508.6 455.0 L460.2 445.0 L401.1 427.0 L334.3 427.0 L256.9 427.0 L208.5 452.0 L150.4 460.0 L109.7 462.0 L102.9 440.0 L103.9 410.0 L106.8 389.0 L160.1 371.0 L218.2 365.0 L276.2 360.0 L324.6 380.0 L387.6 365.0 L392.4 353.0 L353.7 340.0 L295.6 330.0 L237.5 333.0 L198.8 337.0 L160.1 335.0 L125.2 336.0 L116.5 320.0 L103.9 300.0 L97.1 278.0 L85.5 253.0 L72.9 240.0 L57.4 225.0 L41.0 229.0 L31.3 221.0 L39.0 216.0 L53.6 213.0 L71.0 202.0 L86.5 187.0 L94.2 177.0 L111.7 153.0 L123.3 125.0 L129.1 100.0 L131.0 92.0Z"/>
+          <text class="lbl" x="405" y="42">Mauritanie</text>
+          <text class="lbl" x="580" y="218">Mali</text>
+          <text class="lbl" x="232" y="352">Gambie</text>
+          <text class="lbl" x="140" y="484">Guinée-Bissau</text>
+          <text class="lbl" x="470" y="484">Guinée</text>
+          <text class="sea" x="14" y="318">Océan</text><text class="sea" x="14" y="334">Atlantique</text>
+          <g class="ref"><circle cx="40" cy="226" r="3.5"/><text x="18" y="252">Dakar</text></g>
+          <g class="pin" data-ag="stlouis" tabindex="0" role="button" aria-label="Voir l'agence de Saint-Louis"><circle class="halo" cx="132" cy="92" r="9"/><circle class="dot" cx="132" cy="92" r="7"/><text x="148" y="91">Saint-Louis</text><text class="sub" x="148" y="107">1 agence</text></g>
+          <g class="pin" data-ag="mboro1 mboro2" tabindex="0" role="button" aria-label="Voir les agences de Mboro"><circle class="halo" cx="94.2" cy="180" r="9"/><circle class="dot" cx="94.2" cy="180" r="7"/><text x="111" y="178">Mboro</text><text class="sub" x="111" y="194">2 agences</text></g>
+          <g class="pin" data-ag="thies" tabindex="0" role="button" aria-label="Voir l'agence de Thiès"><circle class="halo" cx="89.4" cy="216" r="9"/><circle class="dot" cx="89.4" cy="216" r="7"/><text x="106" y="224">Thiès</text><text class="sub" x="106" y="240">1 agence</text></g>
+        </svg>
+        <div class="mapinfo" id="mapinfo" aria-live="polite"><small>Mboro</small><b>Agence Mboro 1</b><span>Adresse à compléter</span></div>
+      </div>
+      <div class="ag-list">
+        <article class="agc" data-ag="mboro1" data-name="Mboro 1" data-city="Mboro" data-wa="">
+          <button class="agc-h" type="button" aria-expanded="false" aria-controls="ag-mboro1"><span><small>Mboro</small><b>Agence Mboro 1</b></span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="agc-b" id="ag-mboro1"><div><div class="agc-in">
+            <p><svg viewBox="0 0 24 24"><path d="M12 22s7-6.6 7-12a7 7 0 0 0-14 0c0 5.4 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="todo">Adresse à compléter</span></p>
+            <p><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3l2 5-2.5 2.5a16 16 0 0 0 6 6L15 13l5 2z"/></svg><span class="todo">Téléphone à compléter</span></p>
+            <p><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="todo">Horaires à compléter</span></p>
+            <div class="agc-a"><a class="btn ghost sm" href="https://www.google.com/maps/search/?api=1&amp;query=ETS%20LDD%20Mboro%20S%C3%A9n%C3%A9gal" target="_blank" rel="noopener">Itinéraire</a><a class="btn gold sm" href="#devis" data-agence="Mboro 1">Devis avec cette agence</a></div>
+          </div></div></div>
+        </article>
+        <article class="agc" data-ag="mboro2" data-name="Mboro 2" data-city="Mboro" data-wa="">
+          <button class="agc-h" type="button" aria-expanded="false" aria-controls="ag-mboro2"><span><small>Mboro</small><b>Agence Mboro 2</b></span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="agc-b" id="ag-mboro2"><div><div class="agc-in">
+            <p><svg viewBox="0 0 24 24"><path d="M12 22s7-6.6 7-12a7 7 0 0 0-14 0c0 5.4 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="todo">Adresse à compléter</span></p>
+            <p><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3l2 5-2.5 2.5a16 16 0 0 0 6 6L15 13l5 2z"/></svg><span class="todo">Téléphone à compléter</span></p>
+            <p><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="todo">Horaires à compléter</span></p>
+            <div class="agc-a"><a class="btn ghost sm" href="https://www.google.com/maps/search/?api=1&amp;query=ETS%20LDD%20Mboro%20S%C3%A9n%C3%A9gal" target="_blank" rel="noopener">Itinéraire</a><a class="btn gold sm" href="#devis" data-agence="Mboro 2">Devis avec cette agence</a></div>
+          </div></div></div>
+        </article>
+        <article class="agc" data-ag="thies" data-name="Thiès" data-city="Thiès" data-wa="">
+          <button class="agc-h" type="button" aria-expanded="false" aria-controls="ag-thies"><span><small>Thiès</small><b>Agence Thiès</b></span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="agc-b" id="ag-thies"><div><div class="agc-in">
+            <p><svg viewBox="0 0 24 24"><path d="M12 22s7-6.6 7-12a7 7 0 0 0-14 0c0 5.4 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="todo">Adresse à compléter</span></p>
+            <p><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3l2 5-2.5 2.5a16 16 0 0 0 6 6L15 13l5 2z"/></svg><span class="todo">Téléphone à compléter</span></p>
+            <p><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="todo">Horaires à compléter</span></p>
+            <div class="agc-a"><a class="btn ghost sm" href="https://www.google.com/maps/search/?api=1&amp;query=ETS%20LDD%20Thi%C3%A8s%20S%C3%A9n%C3%A9gal" target="_blank" rel="noopener">Itinéraire</a><a class="btn gold sm" href="#devis" data-agence="Thiès">Devis avec cette agence</a></div>
+          </div></div></div>
+        </article>
+        <article class="agc" data-ag="stlouis" data-name="Saint-Louis" data-city="Saint-Louis" data-wa="">
+          <button class="agc-h" type="button" aria-expanded="false" aria-controls="ag-stlouis"><span><small>Saint-Louis</small><b>Agence Saint-Louis</b></span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="agc-b" id="ag-stlouis"><div><div class="agc-in">
+            <p><svg viewBox="0 0 24 24"><path d="M12 22s7-6.6 7-12a7 7 0 0 0-14 0c0 5.4 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="todo">Adresse à compléter</span></p>
+            <p><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3l2 5-2.5 2.5a16 16 0 0 0 6 6L15 13l5 2z"/></svg><span class="todo">Téléphone à compléter</span></p>
+            <p><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="todo">Horaires à compléter</span></p>
+            <div class="agc-a"><a class="btn ghost sm" href="https://www.google.com/maps/search/?api=1&amp;query=ETS%20LDD%20Saint-Louis%20S%C3%A9n%C3%A9gal" target="_blank" rel="noopener">Itinéraire</a><a class="btn gold sm" href="#devis" data-agence="Saint-Louis">Devis avec cette agence</a></div>
+          </div></div></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.dv{padding:112px 0;background:linear-gradient(180deg,var(--bg2) 0%,var(--bg) 100%)}
+.dv-g{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:start}
+.dv-l .h2{margin:18px 0 22px}
+.dv-l>p{max-width:44ch;margin:0 0 30px;color:var(--soft);font-size:17px}
+.dv-pts{display:grid;gap:14px;list-style:none;padding:0;margin:0}
+.dv-pts li{display:flex;align-items:center;gap:12px;font-weight:500}
+.dv-pts svg{flex:none;width:28px;height:28px;padding:6px;border-radius:50%;background:rgba(227,173,60,.15);fill:none;stroke:var(--gold);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.dv-card{padding:34px;border-radius:28px;border:1px solid var(--line);background:var(--card);box-shadow:0 40px 90px rgba(0,0,0,.4)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:0 0 30px}
+.steps li{padding-top:12px;border-top:3px solid rgba(244,239,227,.14);color:var(--soft);font-size:14px;font-weight:600;transition:color .3s,border-color .3s}
+.steps li.on,.steps li.ok{color:var(--ink);border-color:var(--gold)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.st h3{display:block;padding:0;margin-bottom:20px;font:700 24px/1.2 Archivo,sans-serif;font-stretch:105%}
+.st{display:none}.st.on{display:block;animation:fade .5s both}
+.needs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.need{position:relative;cursor:pointer}
+.need input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.need span{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:104px;padding:16px;border-radius:16px;border:1px solid var(--line);background:rgba(244,239,227,.03);font-weight:600;font-size:15px;line-height:1.3;transition:border-color .25s,background .25s}
+.need .ico{width:26px;height:26px;color:var(--gold)}
+.need input:checked+span{border-color:var(--gold);background:rgba(227,173,60,.13)}
+.need input:focus-visible+span{outline:3px solid var(--gold2);outline-offset:2px}
+.f{display:grid;gap:8px;margin-bottom:16px;font-weight:600;font-size:14px}
+.f input,.f select,.f textarea{width:100%;padding:14px 16px;border-radius:14px;border:1px solid rgba(244,239,227,.18);background:#0a1c12;color:var(--ink);font:16px Inter,sans-serif}
+.f select{appearance:none;-webkit-appearance:none;padding-right:44px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23e3ad3c' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.f textarea{resize:vertical;min-height:110px}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(227,173,60,.25)}
+.opt{color:var(--soft);font-weight:400}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}
+.recap{margin:0 0 18px;padding:18px;border-radius:16px;border:1px solid var(--line);background:#0a1c12;color:#dfe4dc;font:15px/1.65 Inter,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.done-a{display:flex;flex-wrap:wrap;gap:10px}
+.note{margin:14px 0 0;color:var(--soft);font-size:14px}
+.err{min-height:1.6em;margin:12px 0 0;color:#ffb8a6;font-weight:600}
+.dv-act{display:flex;justify-content:space-between;gap:12px;margin-top:8px}
+.dv-act .gold{margin-left:auto}
+@media(max-width:960px){.dv-g{grid-template-columns:minmax(0,1fr);gap:40px}}
+@media(max-width:560px){.needs{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.dv-card{padding:22px}.steps li{font-size:13px}}
+</style>
+<section class="dv" id="devis">
+  <div class="wrap dv-g">
+    <div class="dv-l" data-r>
+      <p class="lab">Demande de devis</p>
+      <h2 class="h2">Votre projet, en trois étapes.</h2>
+      <p>Dites-nous ce dont vous avez besoin : votre demande part directement sur WhatsApp, vers l'agence de votre choix.</p>
+      <ul class="dv-pts">
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Moins d'une minute à remplir</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>L'agence la plus proche de chez vous</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Un échange direct sur WhatsApp</li>
+      </ul>
+    </div>
+    <form class="dv-card" id="dv" novalidate data-r>
+      <ol class="steps" aria-label="Étapes"><li class="on">1 · Besoin</li><li>2 · Détails</li><li>3 · Coordonnées</li></ol>
+      <fieldset class="st on" data-st="0">
+        <legend>De quoi avez-vous besoin ?</legend>
+        <div class="needs">
+          <label class="need"><input type="checkbox" name="need" value="Motopompe"><span><svg class="ico" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>Motopompe</span></label>
+          <label class="need"><input type="checkbox" name="need" value="Panneaux solaires"><span><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Panneaux solaires</span></label>
+          <label class="need"><input type="checkbox" name="need" value="Batteries"><span><svg class="ico" viewBox="0 0 24 24"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2M6 10v4M10 10v4"/></svg>Batteries</span></label>
+          <label class="need"><input type="checkbox" name="need" value="Groupe électrogène"><span><svg class="ico" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Groupe électrogène</span></label>
+          <label class="need"><input type="checkbox" name="need" value="Tuyauterie et irrigation"><span><svg class="ico" viewBox="0 0 24 24"><path d="M3 7h8a4 4 0 0 1 4 4v10M3 11h6"/></svg>Tuyauterie et irrigation</span></label>
+          <label class="need"><input type="checkbox" name="need" value="Quincaillerie"><span><svg class="ico" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>Quincaillerie</span></label>
+          <label class="need"><input type="checkbox" name="need" value="Autre"><span><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Autre besoin</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="st" data-st="1">
+        <legend>Parlez-nous de votre projet</legend>
+        <div class="two">
+          <label class="f">Source d'eau<select id="water"><option value="">Choisir</option><option>Puits</option><option>Forage</option><option>Fleuve ou marigot</option><option>Bassin</option><option>Réseau</option><option>Pas concerné</option></select></label>
+          <label class="f">Surface à équiper<select id="surface"><option value="">Choisir</option><option>Moins de 1 hectare</option><option>De 1 à 5 hectares</option><option>De 5 à 20 hectares</option><option>Plus de 20 hectares</option><option>Pas concerné</option></select></label>
+        </div>
+        <label class="f"><span>Votre message <span class="opt">(facultatif)</span></span><textarea id="msg" rows="4" placeholder="Ex. : je veux irriguer 2 hectares d'oignons à partir d'un puits."></textarea></label>
+      </fieldset>
+      <fieldset class="st" data-st="2">
+        <legend>Vos coordonnées</legend>
+        <div class="two">
+          <label class="f">Nom complet<input id="nom" autocomplete="name" required></label>
+          <label class="f">Téléphone<input id="tel" type="tel" inputmode="tel" autocomplete="tel" required></label>
+        </div>
+        <label class="f">Agence<select id="agence"><option>Mboro 1</option><option>Mboro 2</option><option>Thiès</option><option>Saint-Louis</option></select></label>
+      </fieldset>
+      <div class="st" data-st="3">
+        <h3>Votre demande est prête</h3>
+        <p class="recap" id="recap"></p>
+        <div class="done-a">
+          <a class="btn gold" id="wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Envoyer sur WhatsApp</a>
+          <button class="btn ghost" id="copy" type="button">Copier le message</button>
+        </div>
+        <p class="note" id="wa-note"></p>
+      </div>
+      <p class="err" id="err" role="alert"></p>
+      <div class="dv-act">
+        <button class="btn ghost" id="prev" type="button" hidden>Retour</button>
+        <button class="btn gold" id="next" type="button">Continuer</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<style>
+.faq{padding:112px 0}
+.faq-g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:start}
+.faq-g .h2{margin-top:18px}
+.faq-l details{border-top:1px solid var(--line)}
+.faq-l details:last-child{border-bottom:1px solid var(--line)}
+.faq-l summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;list-style:none;cursor:pointer;font:700 clamp(18px,1.8vw,21px)/1.3 Archivo,sans-serif;font-stretch:104%}
+.faq-l summary::-webkit-details-marker{display:none}
+.faq-l summary i{position:relative;flex:none;width:38px;height:38px;border-radius:50%;border:1px solid rgba(244,239,227,.26);transition:background .3s,color .3s,border-color .3s}
+.faq-l summary i::before,.faq-l summary i::after{content:"";position:absolute;left:50%;top:50%;width:13px;height:2px;background:currentColor;transform:translate(-50%,-50%)}
+.faq-l summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s}
+.faq-l details[open] summary i{background:var(--gold);color:var(--dark);border-color:var(--gold)}
+.faq-l details[open] summary i::after{transform:translate(-50%,-50%) rotate(0deg)}
+.faq-l details p{max-width:62ch;margin:0 0 26px;color:var(--soft);font-size:17px}
+@media(max-width:900px){.faq-g{grid-template-columns:minmax(0,1fr);gap:30px}}
+</style>
+<section class="faq" id="faq">
+  <div class="wrap faq-g">
+    <div data-r><p class="lab">Questions fréquentes</p><h2 class="h2">Vous vous demandez peut-être…</h2></div>
+    <div class="faq-l" data-r>
+      <details open><summary>Puis-je commander en ligne ?<i></i></summary><p>Oui. Notre boutique en ligne présente nos produits : vous pouvez y passer commande et suivre vos achats depuis votre compte client.</p></details>
+      <details><summary>Comment demander un devis ?<i></i></summary><p>Remplissez le formulaire en trois étapes plus haut : votre demande part sur WhatsApp, vers l'agence de votre choix. Vous pouvez aussi passer directement dans l'une de nos quatre agences.</p></details>
+      <details><summary>J'ai un problème avec un produit acheté, que faire ?<i></i></summary><p>Depuis votre compte client, ouvrez la commande concernée et faites une demande de retour en expliquant le problème. L'agence l'étudie, puis vous propose un échange, un remboursement ou vous rappelle pour trouver une solution.</p></details>
+      <details><summary>Où se trouvent vos agences ?<i></i></summary><p>Nous avons deux agences à Mboro, une à Thiès et une à Saint-Louis. Retrouvez-les sur la carte, avec leurs coordonnées.</p></details>
+      <details><summary>Pouvez-vous m'aider à choisir mon équipement ?<i></i></summary><p>Oui, c'est notre métier depuis 1998. Indiquez-nous votre surface, votre source d'eau et votre besoin : nos équipes vous orientent vers le matériel adapté.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{position:relative;padding:180px 0;overflow:hidden;isolation:isolate}
+.cta-bg{position:absolute;inset:-14% 0;z-index:-2;will-change:transform}
+.cta-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.cta::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,18,11,.92) 0%,rgba(6,18,11,.6) 50%,rgba(6,18,11,.2) 100%),linear-gradient(0deg,rgba(4,12,7,.9) 0%,rgba(4,12,7,0) 30%)}
+.cta h2{max-width:12ch;font-size:clamp(40px,6.4vw,92px);font-stretch:116%;line-height:.98}
+.cta p{max-width:48ch;margin:24px 0 32px;color:#dfe4dc;font-size:18px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:700px){.cta{padding:120px 0}}
+</style>
+<section class="cta">
+  <div class="cta-bg" data-speed="-0.18"><img src="img/champ-solaire.jpg" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
+  <div class="wrap" data-r>
+    <h2>Votre prochaine saison commence ici.</h2>
+    <p>Passez dans l'une de nos agences ou envoyez-nous votre projet : on vous aide à trouver l'équipement adapté.</p>
+    <div class="row"><a class="btn gold" href="#devis">Demander un devis <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="#agences">Trouver une agence</a></div>
+  </div>
+</section>
+</main>
+
+<style>
+.ft{padding:90px 0 30px;background:#040c07;border-top:1px solid var(--line)}
+.ft-top{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px}
+.ft-top p{max-width:38ch;margin:18px 0 0;color:var(--soft)}
+.ft h4{margin:0 0 16px;font:700 15px Archivo,sans-serif;font-stretch:105%}
+.ft-c a,.ft-c span{display:block;padding:5px 0;color:var(--soft);text-decoration:none;font-size:15px}
+.ft-c a:hover{color:var(--gold)}
+.ft-word{margin:70px 0 26px;color:transparent;-webkit-text-stroke:1px rgba(227,173,60,.4);font:900 clamp(110px,30vw,400px)/.8 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.02em;text-align:center;white-space:nowrap;user-select:none}
+.ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;border-top:1px solid var(--line);color:#879489;font-size:14px}
+@media(max-width:900px){.ft-top{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ft-top{grid-template-columns:minmax(0,1fr)}}
+.fab{position:fixed;right:20px;bottom:20px;z-index:40;display:flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--gold);color:var(--dark);font-weight:700;text-decoration:none;box-shadow:0 16px 40px rgba(0,0,0,.45);transform:translateY(140px);transition:transform .5s cubic-bezier(.2,.7,.2,1),background .25s}
+.fab:hover{background:var(--gold2)}.fab.show{transform:none}.fab.show.away{transform:translateY(140px)}
+.fab svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.toast{position:fixed;left:50%;bottom:92px;z-index:80;max-width:calc(100vw - 32px);padding:12px 18px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:600;font-size:15px;text-align:center;opacity:0;transform:translate(-50%,20px);transition:opacity .3s,transform .3s;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:520px){.fab{width:56px;padding:0;justify-content:center}.fab span{display:none}}
+</style>
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-top">
+      <div>
+        <span class="brand"><svg class="mono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="24" y="28.6" text-anchor="middle" fill="currentColor" font-family="Archivo, sans-serif" font-weight="800" font-size="13.5">LDD</text></svg><span class="bt"><b>ETS LDD</b><small>Depuis 1998</small></span></span>
+        <p>Motopompes, énergie solaire, batteries, groupes électrogènes, tuyauterie et quincaillerie pour les exploitations du Sénégal.</p>
+      </div>
+      <div class="ft-c"><h4>Navigation</h4><a href="#solutions">Solutions</a><a href="#produits">Produits</a><a href="#histoire">Notre histoire</a><a href="#devis">Demande de devis</a><a href="#faq">Questions fréquentes</a></div>
+      <div class="ft-c"><h4>Nos agences</h4><a href="#agences">Mboro (2 agences)</a><a href="#agences">Thiès</a><a href="#agences">Saint-Louis</a></div>
+      <div class="ft-c"><h4>Contact</h4><span>WhatsApp : à compléter</span><span>Email : à compléter</span><a href="#" data-soc>Facebook</a><a href="#" data-soc>Instagram</a><a href="#" data-soc>TikTok</a></div>
+    </div>
+    <div class="ft-word" aria-hidden="true">LDD</div>
+    <div class="ft-bot"><span>© <span id="yr">2026</span> ETS LDD. Tous droits réservés.</span><span>Fondée en 1998 par Lamane Diop Djitte · Photos d'illustration</span></div>
+  </div>
+</footer>
+<a class="fab" id="fab" href="#devis" aria-label="Contacter une agence"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg><span>Parler à une agence</span></a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+  const $ = (s, c = document) => c.querySelector(s);
+  const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const B = document.body;
+  const WA = (B.dataset.whatsapp || '').replace(/\D/g, '');
+  const SHOP = B.dataset.shopUrl || '';
+  const RM = matchMedia('(prefers-reduced-motion: reduce)');
+  const HAS_IO = 'IntersectionObserver' in window;
+
+  const toastEl = $('#toast');
+  let toastT;
+  const toast = (m) => { toastEl.textContent = m; toastEl.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => toastEl.classList.remove('show'), 3400); };
+
+  // Années
+  const Y = new Date().getFullYear();
+  $('#yr').textContent = Y;
+  const yrs = $('#yrs');
+  yrs.dataset.count = Y - 1998;
+  yrs.textContent = Y - 1998;
+
+  // Liens boutique, réseaux, WhatsApp
+  $$('a[data-shop]').forEach((a) => {
+    if (SHOP) { a.href = SHOP; a.target = '_blank'; a.rel = 'noopener'; }
+    else a.addEventListener('click', (e) => { e.preventDefault(); toast('Le lien vers la boutique en ligne sera ajouté ici.'); });
+  });
+  $$('a[data-soc]').forEach((a) => a.addEventListener('click', (e) => { if (a.getAttribute('href') === '#') { e.preventDefault(); toast('Lien du réseau social à compléter.'); } }));
+  const fab = $('#fab');
+  if (WA) { fab.href = 'https://wa.me/' + WA; fab.target = '_blank'; fab.rel = 'noopener'; }
+
+  // Apparition au défilement
+  const reveal = HAS_IO ? new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); reveal.unobserve(e.target); } }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 }) : null;
+  $$('[data-r]').forEach((el) => (reveal ? reveal.observe(el) : el.classList.add('in')));
+
+  // Compteurs
+  const countUp = (el) => {
+    const t = +el.dataset.count;
+    if (RM.matches) { el.textContent = t; return; }
+    const s = performance.now(), d = 1500;
+    const f = (n) => { const p = Math.min(1, (n - s) / d); el.textContent = Math.round(t * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(f); };
+    requestAnimationFrame(f);
+  };
+  if (HAS_IO && !RM.matches) {
+    const cio = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { countUp(e.target); cio.unobserve(e.target); } }, { threshold: 0.6 });
+    $$('[data-count]').forEach((el) => { el.textContent = '0'; cio.observe(el); });
+  }
+
+  // En-tête, barre de progression, parallaxe
+  const hd = $('#hd'), bar = $('#bar');
+  const pEls = $$('[data-speed]');
+  const para = () => {
+    const vh = innerHeight;
+    for (const el of pEls) {
+      const r = el.parentElement.getBoundingClientRect();
+      if (r.bottom < -300 || r.top > vh + 300) continue;
+      const off = (r.top + r.height / 2 - vh / 2) * parseFloat(el.dataset.speed);
+      el.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0)';
+    }
+  };
+  let ticking = false;
+  const onScroll = () => {
+    const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+    hd.classList.toggle('solid', y > 40);
+    bar.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+    fab.classList.toggle('show', y > innerHeight * 0.8);
+    if (!RM.matches && innerWidth > 900) para();
+    ticking = false;
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+
+  // Bouton flottant masqué pendant la demande de devis
+  if (HAS_IO) new IntersectionObserver((es) => { for (const e of es) fab.classList.toggle('away', e.isIntersecting); }, { threshold: 0.15 }).observe($('#devis'));
+
+  // Lien actif dans le menu
+  if (HAS_IO) {
+    const navA = $$('.nav a');
+    const sio = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) navA.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }, { rootMargin: '-45% 0px -50% 0px' });
+    navA.forEach((a) => { const s = $(a.getAttribute('href')); if (s) sio.observe(s); });
+  }
+
+  // Menu mobile
+  const menu = $('#menu'), burger = $('#burger'), mclose = $('#mclose');
+  const setMenu = (open) => {
+    menu.hidden = !open;
+    burger.setAttribute('aria-expanded', String(open));
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+    (open ? mclose : burger).focus();
+  };
+  burger.addEventListener('click', () => setMenu(true));
+  mclose.addEventListener('click', () => setMenu(false));
+  $$('#menu a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+  menu.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+
+  // Solutions (onglets)
+  const tabs = $$('.tab'), imgs = $$('.imgs img'), panes = $$('.pane');
+  const setTab = (i) => {
+    tabs.forEach((t, k) => { const on = k === i; t.classList.toggle('on', on); t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+    imgs.forEach((m, k) => m.classList.toggle('on', k === i));
+    panes.forEach((p, k) => { p.hidden = k !== i; });
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => setTab(i));
+    t.addEventListener('keydown', (e) => {
+      const d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      const n = (i + d + tabs.length) % tabs.length;
+      setTab(n); tabs[n].focus();
+    });
+  });
+
+  // Carrousel des gammes
+  const rail = $('#rail'), pv = $('#pv'), nx = $('#nx');
+  const stepW = () => { const c = $('.pc', rail); return c ? c.getBoundingClientRect().width + 22 : 320; };
+  const upd = () => { pv.disabled = rail.scrollLeft < 8; nx.disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 8; };
+  const go = (dir) => rail.scrollBy({ left: dir * stepW(), behavior: RM.matches ? 'auto' : 'smooth' });
+  pv.addEventListener('click', () => go(-1));
+  nx.addEventListener('click', () => go(1));
+  rail.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true });
+  rail.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+  addEventListener('resize', upd);
+  upd();
+
+  // Carte et agences
+  const cards = $$('.agc'), pins = $$('.pin'), mapinfo = $('#mapinfo');
+  const selAg = (id) => {
+    let cur = null;
+    cards.forEach((c) => {
+      const on = c.dataset.ag === id;
+      c.classList.toggle('on', on);
+      $('.agc-h', c).setAttribute('aria-expanded', String(on));
+      $('.agc-b', c).inert = !on;
+      if (on) cur = c;
+    });
+    pins.forEach((p) => p.classList.toggle('on', p.dataset.ag.split(' ').includes(id)));
+    if (cur) {
+      $('small', mapinfo).textContent = cur.dataset.city;
+      $('b', mapinfo).textContent = $('.agc-h b', cur).textContent;
+      $('span', mapinfo).textContent = $('.agc-in p', cur).textContent.trim();
+    }
+  };
+  cards.forEach((c) => $('.agc-h', c).addEventListener('click', () => selAg(c.dataset.ag)));
+  pins.forEach((p) => {
+    const pick = () => selAg(p.dataset.ag.split(' ')[0]);
+    p.addEventListener('click', pick);
+    p.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+  });
+  selAg('mboro1');
+  const mapSvg = $('#mapsvg'), narrow = matchMedia('(max-width: 600px)');
+  const fitMap = () => mapSvg.setAttribute('viewBox', narrow.matches ? '0 14 390 456' : '0 0 650 490');
+  fitMap();
+  if (narrow.addEventListener) narrow.addEventListener('change', fitMap);
+
+  // Demande de devis en 3 étapes
+  const form = $('#dv');
+  const H = window.claude && window.claude.hot;
+  const fresh = () => ({ step: 0, needs: [], water: '', surface: '', msg: '', nom: '', tel: '', agence: 'Mboro 1' });
+  let S = fresh();
+  let booted = false, touched = false;
+  const sts = $$('.st', form), stepLis = $$('.steps li', form);
+  const prev = $('#prev'), next = $('#next'), err = $('#err'), recap = $('#recap'), wa = $('#wa'), note = $('#wa-note');
+  const FIELDS = ['water', 'surface', 'msg', 'nom', 'tel', 'agence'];
+  const save = () => { if (H && H.snapshot) H.snapshot(() => ({ S })); };
+  const text = () => [
+    'Bonjour ETS LDD (agence ' + S.agence + '),',
+    'Je souhaite un devis pour : ' + S.needs.join(', ') + '.',
+    "Source d'eau : " + (S.water || 'non précisée'),
+    'Surface : ' + (S.surface || 'non précisée'),
+    S.msg ? 'Message : ' + S.msg : '',
+    'Nom : ' + S.nom,
+    'Téléphone : ' + S.tel
+  ].filter(Boolean).join('\n');
+  const agencyWa = () => { const c = cards.find((x) => x.dataset.name === S.agence); return ((c && c.dataset.wa) || WA).replace(/\D/g, ''); };
+  const sync = () => {
+    $$('input[name=need]', form).forEach((i) => { i.checked = S.needs.includes(i.value); });
+    FIELDS.forEach((f) => { $('#' + f).value = S[f]; });
+  };
+  const render = () => {
+    sts.forEach((s) => s.classList.toggle('on', +s.dataset.st === S.step));
+    stepLis.forEach((l, k) => { l.classList.toggle('on', k === Math.min(S.step, 2)); l.classList.toggle('ok', k < S.step); });
+    prev.hidden = S.step === 0;
+    next.hidden = S.step === 3;
+    next.textContent = S.step === 2 ? 'Voir ma demande' : 'Continuer';
+    prev.textContent = S.step === 3 ? 'Modifier' : 'Retour';
+    err.textContent = '';
+    if (S.step === 3) {
+      const t = text(), n = agencyWa();
+      recap.textContent = t;
+      if (n) { wa.href = 'https://wa.me/' + n + '?text=' + encodeURIComponent(t); wa.removeAttribute('aria-disabled'); note.textContent = ''; }
+      else { wa.href = '#'; wa.setAttribute('aria-disabled', 'true'); note.textContent = "Le numéro WhatsApp de l'agence n'est pas encore configuré : copiez le message en attendant."; }
+    }
+    save();
+  };
+  const valid = () => {
+    if (S.step === 0 && !S.needs.length) { err.textContent = 'Choisissez au moins un besoin pour continuer.'; return false; }
+    if (S.step === 2) {
+      if (S.nom.trim().length < 2) { err.textContent = 'Indiquez votre nom.'; $('#nom').focus(); return false; }
+      if (S.tel.replace(/\D/g, '').length < 7) { err.textContent = 'Indiquez un numéro de téléphone valide.'; $('#tel').focus(); return false; }
+    }
+    return true;
+  };
+  const keepInView = () => { const r = form.getBoundingClientRect(); if (r.top < 70) form.scrollIntoView({ behavior: RM.matches ? 'auto' : 'smooth', block: 'start' }); };
+  const onField = (e) => {
+    const t = e.target;
+    if (t.name === 'need') S.needs = $$('input[name=need]:checked', form).map((i) => i.value);
+    else if (FIELDS.includes(t.id)) S[t.id] = t.value;
+    else return;
+    touched = true;
+    if (err.textContent) err.textContent = '';
+    save();
+  };
+  form.addEventListener('input', onField);
+  form.addEventListener('change', onField);
+  form.addEventListener('submit', (e) => e.preventDefault());
+  next.addEventListener('click', () => { touched = true; if (!valid()) return; S.step = Math.min(3, S.step + 1); render(); keepInView(); });
+  prev.addEventListener('click', () => { S.step = Math.max(0, S.step - 1); render(); keepInView(); });
+  wa.addEventListener('click', (e) => {
+    if (wa.getAttribute('aria-disabled')) { e.preventDefault(); toast("Ajoutez le numéro WhatsApp de l'agence pour activer l'envoi."); return; }
+    toast('Votre demande s\u2019ouvre dans WhatsApp.');
+    setTimeout(() => { S = fresh(); sync(); render(); }, 1200);
+  });
+  $('#copy').addEventListener('click', () => {
+    const t = text();
+    const fallback = () => { const r = document.createRange(); r.selectNodeContents(recap); const s = getSelection(); s.removeAllRanges(); s.addRange(r); toast('Texte sélectionné : copiez-le avec Ctrl+C.'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(() => toast('Message copié.'), fallback);
+    else fallback();
+  });
+  $$('a[data-need]').forEach((b) => b.addEventListener('click', () => {
+    b.dataset.need.split(',').forEach((n) => { if (!S.needs.includes(n)) S.needs.push(n); });
+    S.step = 0; sync(); render();
+  }));
+  $$('a[data-agence]').forEach((b) => b.addEventListener('click', () => { S.agence = b.dataset.agence; sync(); render(); }));
+  const start = (d) => {
+    if (booted) return;
+    booted = true;
+    if (!touched && d && d.S && typeof d.S === 'object') S = Object.assign(fresh(), d.S);
+    sync(); render();
+  };
+  if (H && H.ready) H.ready(start); else start((H && H.data) || {});
+}
+</script>
+</body>
+</html>
